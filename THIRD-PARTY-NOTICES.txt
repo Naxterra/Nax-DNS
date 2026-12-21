@@ -1,6 +1,6 @@
 Nax-DNSManager: third-party notices
 
-Nax-DNSManager is licensed under the Nax Source-Available License 1.0 (see LICENSE). The release contains the following third-party components. Their license texts and copyright notices are reproduced below, as their licenses require. These components stay under their own licenses.
+Nax-DNSManager is licensed under the Nax Source-Available License 1.1 (see LICENSE). The release contains the following third-party components. Their license texts and copyright notices are reproduced below, as their licenses require. These components stay under their own licenses.
 
 Nax-DNSService.exe and Nax-DNSManager.exe are statically linked Go programs. The Go modules below are the ones that the Go toolchain reports as compiled into the two executables. WinDivert.dll and WinDivert64.sys are shipped as separate files.
 
