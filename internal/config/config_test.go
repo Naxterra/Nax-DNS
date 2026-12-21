@@ -256,7 +256,7 @@ func TestOlderConfigurationIsMigratedInsteadOfDiscarded(t *testing.T) {
 	}
 }
 
-// Files from before 0.3.5 have a local-names rule without the IPv6 reverse
+// Files from before 0.3.6 have a local-names rule without the IPv6 reverse
 // zones, so PTR lookups for fd00:: and fe80:: addresses would reach the
 // provider. The upgrade adds them and keeps the owner's own changes.
 func TestUpgradeAddsIPv6LocalReverseZonesAndKeepsOwnChanges(t *testing.T) {

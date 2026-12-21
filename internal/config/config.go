@@ -197,7 +197,7 @@ func (c *Config) migrate() {
 		s.HedgeMs = 0
 	}
 	if c.Version < 2 {
-		// Before 0.3.5 the built-in local-names rule covered only private IPv4
+		// Before 0.3.6 the built-in local-names rule covered only private IPv4
 		// reverse zones. The IPv6 ones are added to it; everything else the
 		// user changed in the rule (its action, extra domains, switching it
 		// off) is kept, and a rule the user deleted is not brought back.

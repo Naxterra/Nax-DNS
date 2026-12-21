@@ -18,7 +18,7 @@ import (
 )
 
 // Version is shown in the UI.
-const Version = "0.3.5"
+const Version = "0.3.6"
 
 type Engine struct {
 	mu   sync.Mutex
